@@ -35,9 +35,10 @@ The solution should be sized and tested carefully to ensure that the monitoring 
 ## Deployment
 
 1. Create a **Web v2** connection using a user or service principal with sufficient permissions to call the [Create Blocked Actor API](https://learn.microsoft.com/en-us/rest/api/fabric/core/surge-protection/create-blocked-actor?tabs=HTTP).
-2. Create a workspace.
-3. Import the `deploy.ipynb` notebook into the workspace.
-4. Configure the parameters, including an existing workspace to use for testing.
-5. Run the notebook with **deploy all**.
-6. Execution will fail at cell 3 because the newly created lakehouse must be attached to the notebook. Attach it before continuing.
-7. Run the notebook again with **deploy all**.
+   ![new connection](./media/new_connection.png)
+3. Create a workspace.
+4. Import the `deploy.ipynb` notebook into the workspace.
+5. Configure the parameters in cell 1, including some existing workspaces to use for testing.
+6. Run the notebook with **deploy all**.
+7. Execution will fail at cell 7 because the newly created lakehouse must be attached to the notebook. Attach it before continuing.
+8. Run the notebook again with **deploy all**.
